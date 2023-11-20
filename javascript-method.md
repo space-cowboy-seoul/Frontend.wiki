@@ -1,3 +1,5 @@
 ### Object.keys()
-
 https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Object/keys
+
+### Event.preventDefault()
+https://developer.mozilla.org/ko/docs/Web/API/Event/preventDefault
