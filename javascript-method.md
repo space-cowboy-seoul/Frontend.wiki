@@ -6,3 +6,10 @@ https://developer.mozilla.org/ko/docs/Web/API/Event/preventDefault
 
 ### Element:getBoundingClientRect()
 https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
+
+### Array.prototype.map.call()
+https://velog.io/@gth1123/Array.prototype.map.call
+
+
+
+
