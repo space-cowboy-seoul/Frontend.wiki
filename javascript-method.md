@@ -10,6 +10,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
 ### Array.prototype.map.call()
 https://velog.io/@gth1123/Array.prototype.map.call
 
+### document.elementFromPoint
+https://velog.io/@jeong_eeeun/document.elementFromPoint
 
 
 
