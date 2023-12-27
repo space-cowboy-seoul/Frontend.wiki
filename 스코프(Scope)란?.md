@@ -17,3 +17,4 @@
 
 ### 참고자료       
 https://poiemaweb.com/js-scope      
+https://velog.io/@party3205/JavaScript%EC%8A%A4%EC%BD%94%ED%94%84%EB%A5%BC-%EB%B0%B0%EC%9B%8C%EB%B3%B4%EC%9E%90        
